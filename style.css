@@ -1,0 +1,504 @@
+/* Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap');
+
+/* Basic Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body */
+body {
+    font-family: 'DM Sans', sans-serif;
+    color: #f5f7ff;
+
+    background:
+        radial-gradient(circle at 12% 12%,
+        rgba(108,124,255,0.22),
+        transparent 32%),
+
+        radial-gradient(circle at 88% 20%,
+        rgba(89,216,232,0.13),
+        transparent 28%),
+
+        #0b1020;
+
+    min-height: 100vh;
+}
+
+/* Main Container */
+.container {
+    width: 92%;
+    max-width: 1120px;
+    margin: auto;
+    padding: 40px 0;
+}
+
+/* Navbar */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 75px;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo span {
+    width: 38px;
+    height: 38px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 12px;
+
+    background: linear-gradient(
+        135deg,
+        #6c7cff,
+        #59d8e8
+    );
+
+    color: #081020;
+}
+
+.nav-text {
+    color: #a6b0ca;
+    font-size: 14px;
+}
+
+/* Header */
+header {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.tag {
+    display: inline-block;
+
+    padding: 9px 15px;
+    border-radius: 30px;
+
+    border: 1px solid rgba(255,255,255,0.1);
+
+    color: #c5caff;
+    font-size: 13px;
+
+    margin-bottom: 22px;
+}
+
+h1 {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 55px;
+    line-height: 1.1;
+    letter-spacing: -2px;
+}
+
+h1 span {
+    background: linear-gradient(
+        90deg,
+        #9ba5ff,
+        #65e1ec
+    );
+
+    -webkit-background-clip: text;
+    color: transparent;
+}
+
+.subtitle {
+    max-width: 570px;
+    margin: 20px auto 30px;
+
+    color: #a6b0ca;
+    line-height: 1.7;
+}
+
+/* Billing Toggle */
+.billing {
+    display: inline-flex;
+    align-items: center;
+    gap: 14px;
+
+    padding: 10px 15px;
+
+    border: 1px solid rgba(255,255,255,0.1);
+    border-radius: 40px;
+
+    background: rgba(255,255,255,0.04);
+}
+
+.billing span {
+    color: #a6b0ca;
+    font-size: 14px;
+}
+
+.billing span.active {
+    color: white;
+    font-weight: 700;
+}
+
+.save {
+    color: #7de3d2 !important;
+    background: rgba(89,216,232,0.1);
+
+    padding: 5px 8px;
+    border-radius: 20px;
+
+    font-size: 11px !important;
+}
+
+/* Toggle Switch */
+.switch {
+    width: 48px;
+    height: 26px;
+
+    border: none;
+    border-radius: 20px;
+
+    background: #6572ef;
+    padding: 3px;
+
+    cursor: pointer;
+}
+
+.switch-knob {
+    display: block;
+
+    width: 20px;
+    height: 20px;
+
+    background: white;
+    border-radius: 50%;
+
+    transition: transform 0.3s ease;
+}
+
+.switch[aria-checked="true"] .switch-knob {
+    transform: translateX(22px);
+}
+
+/* Pricing Cards Layout */
+.pricing-cards {
+    display: grid;
+
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+/* Individual Card */
+.card {
+    position: relative;
+
+    padding: 30px 27px;
+
+    border-radius: 23px;
+    border: 1px solid rgba(255,255,255,0.1);
+
+    background: linear-gradient(
+        155deg,
+        #1a233e,
+        #0e1426
+    );
+
+    overflow: hidden;
+
+    transition:
+        transform 0.3s ease,
+        border-color 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+/* Card Hover Effect */
+.card:hover {
+    transform: translateY(-9px);
+
+    border-color: #7c8aff;
+
+    box-shadow: 0 22px 55px rgba(0,0,0,0.3);
+}
+
+/* Pro Card Highlight */
+.pro {
+    border-color: #6c7cff;
+
+    background: linear-gradient(
+        155deg,
+        #2a3058,
+        #10162b
+    );
+}
+
+/* Plan Name */
+.plan-name {
+    color: #7ca4ff;
+
+    font-size: 13px;
+    font-weight: 700;
+
+    letter-spacing: 1.5px;
+}
+
+/* Headings */
+.card h2 {
+    font-family: 'Space Grotesk', sans-serif;
+
+    font-size: 25px;
+    margin: 12px 0;
+}
+
+/* Description */
+.description {
+    color: #a6b0ca;
+
+    font-size: 14px;
+    line-height: 1.6;
+
+    min-height: 45px;
+}
+
+/* Price */
+.price {
+    display: flex;
+    align-items: baseline;
+
+    gap: 5px;
+    margin-top: 25px;
+
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 42px;
+    font-weight: 700;
+}
+
+/* Price Animation */
+.amount {
+    transition: opacity 0.2s ease;
+}
+
+/* Period */
+.period {
+    color: #a6b0ca;
+    font-size: 13px;
+}
+
+/* Billing Note */
+.billing-note {
+    color: #7de3d2;
+    font-size: 12px;
+
+    margin-top: 5px;
+}
+
+/* Buttons */
+.plan-button {
+    width: 100%;
+
+    padding: 14px;
+    margin: 25px 0;
+
+    border-radius: 12px;
+
+    border: 1px solid rgba(255,255,255,0.2);
+
+    background: rgba(255,255,255,0.05);
+
+    color: white;
+    font-size: 14px;
+    font-weight: 700;
+
+    cursor: pointer;
+
+    transition: all 0.3s ease;
+}
+
+/* Button Hover */
+.plan-button:hover {
+    background: #7c8aff;
+    color: #101426;
+
+    transform: translateY(-3px);
+}
+
+/* Pro Button */
+.pro .plan-button {
+    background: linear-gradient(
+        100deg,
+        #7885ff,
+        #6adce9
+    );
+
+    color: #101426;
+    border: none;
+}
+
+.pro .plan-button:hover {
+    box-shadow: 0 8px 24px rgba(108,124,255,0.3);
+}
+
+/* Feature Heading */
+.card h4 {
+    font-size: 12px;
+    margin-bottom: 18px;
+    color: #e7ebff;
+}
+
+/* Features */
+.card ul {
+    list-style: none;
+
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.card li {
+    color: #c1c9df;
+    font-size: 13px;
+}
+
+/* Ribbons */
+.ribbon {
+    position: absolute;
+
+    top: 18px;
+    right: -31px;
+
+    width: 125px;
+
+    padding: 6px 0;
+
+    text-align: center;
+
+    transform: rotate(35deg);
+
+    background: #a879ff;
+    color: #101426;
+
+    font-size: 11px;
+    font-weight: 800;
+}
+
+/* Team Ribbon */
+.team .ribbon {
+    background: #59d8e8;
+}
+
+/* Bottom Text */
+.bottom-text {
+    text-align: center;
+
+    margin-top: 40px;
+
+    color: #a6b0ca;
+    font-size: 14px;
+}
+
+.bottom-text strong {
+    color: #dce2ff;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+
+    margin-top: 65px;
+
+    color: #69738e;
+    font-size: 12px;
+}
+
+/* Toast Message */
+.toast {
+    position: fixed;
+
+    bottom: 25px;
+    left: 50%;
+
+    transform: translate(-50%, 20px);
+
+    opacity: 0;
+    pointer-events: none;
+
+    background: #eef2ff;
+    color: #101426;
+
+    padding: 14px 20px;
+    border-radius: 12px;
+
+    font-weight: 700;
+
+    transition: 0.3s;
+}
+
+.toast.show {
+    opacity: 1;
+    transform: translate(-50%, 0);
+}
+
+/* Tablet Responsive */
+@media (max-width: 850px) {
+
+    .pricing-cards {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .team {
+        grid-column: 1 / -1;
+        max-width: 520px;
+        width: 100%;
+        justify-self: center;
+    }
+
+    h1 {
+        font-size: 45px;
+    }
+}
+
+/* Mobile Responsive */
+@media (max-width: 580px) {
+
+    .container {
+        padding-top: 25px;
+    }
+
+    nav {
+        margin-bottom: 45px;
+    }
+
+    .nav-text {
+        display: none;
+    }
+
+    .pricing-cards {
+        grid-template-columns: 1fr;
+    }
+
+    .team {
+        grid-column: auto;
+        max-width: none;
+    }
+
+    .card {
+        padding: 27px 24px;
+    }
+
+    h1 {
+        font-size: 36px;
+        letter-spacing: -1px;
+    }
+
+    .subtitle {
+        font-size: 14px;
+    }
+
+    .billing {
+        gap: 9px;
+    }
+}

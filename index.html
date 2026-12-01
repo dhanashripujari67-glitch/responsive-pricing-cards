@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Nexora | Pricing Plans</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- Navbar -->
+        <nav>
+            <div class="logo">
+                <span>N</span> Nexora
+            </div>
+
+            <div class="nav-text">
+                Simple Pricing | No Hidden Fees
+            </div>
+        </nav>
+
+        <!-- Header Section -->
+        <header>
+            <div class="tag">
+                ✦ Pricing That Scales With You
+            </div>
+
+            <h1>
+                Invest in Your
+                <span>Next Big Idea.</span>
+            </h1>
+
+            <p class="subtitle">
+                Powerful tools, thoughtful features, and flexible
+                plans to help your team do its best work.
+            </p>
+
+            <!-- Billing Toggle -->
+            <div class="billing">
+
+                <span id="monthlyLabel" class="active">
+                    Monthly
+                </span>
+
+                <button id="billingSwitch"
+                        class="switch"
+                        aria-checked="false"
+                        role="switch">
+
+                    <span class="switch-knob"></span>
+
+                </button>
+
+                <span id="yearlyLabel">
+                    Yearly
+                </span>
+
+                <span class="save">
+                    SAVE 20%
+                </span>
+
+            </div>
+        </header>
+
+        <!-- Pricing Cards -->
+        <section class="pricing-cards">
+
+            <!-- Starter Plan -->
+            <div class="card starter">
+
+                <div class="plan-name">
+                    STARTER
+                </div>
+
+                <h2>Free</h2>
+
+                <p class="description">
+                    Everything you need to get started.
+                </p>
+
+                <div class="price">
+                    ₹<span class="amount"
+                           data-month="0"
+                           data-year="0">0</span>
+                </div>
+
+                <p class="period">
+                    per user / month
+                </p>
+
+                <button class="plan-button"
+                        data-plan="Starter">
+                    Get Started Free
+                </button>
+
+                <h4>WHAT'S INCLUDED</h4>
+
+                <ul>
+                    <li>✓ Up to 3 projects</li>
+                    <li>✓ Basic analytics</li>
+                    <li>✓ 1 team member</li>
+                    <li>✓ Community support</li>
+                </ul>
+
+            </div>
+
+            <!-- Pro Plan -->
+            <div class="card pro">
+
+                <div class="ribbon">
+                    POPULAR
+                </div>
+
+                <div class="plan-name">
+                    PROFESSIONAL
+                </div>
+
+                <h2>Pro</h2>
+
+                <p class="description">
+                    For creators and growing teams.
+                </p>
+
+                <div class="price">
+                    ₹<span class="amount"
+                           data-month="799"
+                           data-year="639">799</span>
+                </div>
+
+                <p class="period">
+                    per user / month
+                </p>
+
+                <p class="billing-note">
+                    Billed monthly
+                </p>
+
+                <button class="plan-button"
+                        data-plan="Pro">
+                    Choose Pro →
+                </button>
+
+                <h4>EVERYTHING IN STARTER, PLUS</h4>
+
+                <ul>
+                    <li>✓ Unlimited projects</li>
+                    <li>✓ Advanced analytics</li>
+                    <li>✓ Up to 10 team members</li>
+                    <li>✓ Priority email support</li>
+                    <li>✓ Custom dashboards</li>
+                </ul>
+
+            </div>
+
+            <!-- Team Plan -->
+            <div class="card team">
+
+                <div class="ribbon">
+                    BEST VALUE
+                </div>
+
+                <div class="plan-name">
+                    BUSINESS
+                </div>
+
+                <h2>Team</h2>
+
+                <p class="description">
+                    More power and collaboration for teams.
+                </p>
+
+                <div class="price">
+                    ₹<span class="amount"
+                           data-month="1499"
+                           data-year="1199">1499</span>
+                </div>
+
+                <p class="period">
+                    per user / month
+                </p>
+
+                <p class="billing-note">
+                    Billed monthly
+                </p>
+
+                <button class="plan-button"
+                        data-plan="Team">
+                    Choose Team →
+                </button>
+
+                <h4>EVERYTHING IN PRO, PLUS</h4>
+
+                <ul>
+                    <li>✓ Unlimited team members</li>
+                    <li>✓ Advanced permissions</li>
+                    <li>✓ Dedicated account manager</li>
+                    <li>✓ 24/7 priority support</li>
+                    <li>✓ Custom integrations</li>
+                </ul>
+
+            </div>
+
+        </section>
+
+        <!-- Footer -->
+        <div class="bottom-text">
+            Need a custom solution?
+            <strong>Let's build a plan for you.</strong>
+        </div>
+
+        <footer>
+            © 2026 Nexora. Designed for teams with big ideas.
+        </footer>
+
+    </div>
+
+    <div id="toast" class="toast"></div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
